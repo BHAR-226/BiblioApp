@@ -1,0 +1,185 @@
+{
+  "livres": [
+    {
+      "id": "7",
+      "titre": "Le devoir de violence",
+      "auteur": "Yambo Ouologuem",
+      "annee": 1968,
+      "genre": "Roman",
+      "note": 4,
+      "lu": false
+    },
+    {
+      "id": "8",
+      "titre": "L’os de Mor Lam",
+      "auteur": "Birago Diop",
+      "annee": 1943,
+      "genre": "Contes",
+      "note": 4.3,
+      "lu": true
+    },
+    {
+      "id": "9",
+      "titre": "Cahier d’un retour au pays natal",
+      "auteur": "Aimé Césaire",
+      "annee": 1939,
+      "genre": "Poésie",
+      "note": 5,
+      "lu": true
+    },
+    {
+      "id": "10",
+      "titre": "Le monde s’effondre",
+      "auteur": "Chinua Achebe",
+      "annee": 1958,
+      "genre": "Roman",
+      "note": 4.9,
+      "lu": true
+    },
+    {
+      "id": "11",
+      "titre": "Anthologie de la nouvelle poésie nègre et malgache",
+      "auteur": "Léopold Sédar Senghor",
+      "annee": 1948,
+      "genre": "Poésie",
+      "note": 4.8,
+      "lu": false
+    },
+    {
+      "id": "12",
+      "titre": "La Peste noire",
+      "auteur": "Mongo Beti",
+      "annee": 1954,
+      "genre": "Roman",
+      "note": 4.5,
+      "lu": false
+    },
+    {
+      "id": "13",
+      "titre": "Ville cruelle",
+      "auteur": "Mongo Beti",
+      "annee": 1954,
+      "genre": "Roman",
+      "note": 4.4,
+      "lu": true
+    },
+    {
+      "id": "14",
+      "titre": "Le ventre de l’Atlantique",
+      "auteur": "Fatou Diome",
+      "annee": 2003,
+      "genre": "Roman",
+      "note": 4.6,
+      "lu": false
+    },
+    {
+      "id": "15",
+      "titre": "La saison des fous",
+      "auteur": "Ken Bugul",
+      "annee": 1992,
+      "genre": "Roman",
+      "note": 4.3,
+      "lu": false
+    },
+    {
+      "id": "16",
+      "titre": "Mes enfants",
+      "auteur": "Assia Djebar",
+      "annee": 1962,
+      "genre": "Roman",
+      "note": 4.7,
+      "lu": true
+    },
+    {
+      "id": "17",
+      "titre": "Femmes d’Alger dans leur appartement",
+      "auteur": "Assia Djebar",
+      "annee": 1980,
+      "genre": "Nouvelles",
+      "note": 4.8,
+      "lu": false
+    },
+    {
+      "id": "18",
+      "titre": "Le baobab fou",
+      "auteur": "Ken Bugul",
+      "annee": 1982,
+      "genre": "Roman",
+      "note": 4.6,
+      "lu": true
+    },
+    {
+      "id": "19",
+      "titre": "Les bouts de bois de Dieu",
+      "auteur": "Ousmane Sembène",
+      "annee": 1960,
+      "genre": "Roman",
+      "note": 4.9,
+      "lu": true
+    },
+    {
+      "id": "20",
+      "titre": "L’étrange destin de Wangrin",
+      "auteur": "Amadou Hampâté Bâ",
+      "annee": 1973,
+      "genre": "Roman",
+      "note": 4.8,
+      "lu": true
+    },
+    {
+      "id": "faqIjvf9dWo",
+      "titre": "un piège sans fin ",
+      "auteur": "Oublié ",
+      "annee": null,
+      "genre": null,
+      "note": null,
+      "lu": false
+    },
+    {
+      "id": "3lUKHkPKKjY",
+      "titre": "L'enfant noir ",
+      "auteur": "Camara Laye",
+      "annee": 1953,
+      "genre": "Aventure ",
+      "note": 3,
+      "lu": false
+    },
+    {
+      "id": "1IP4Z-nF1hg",
+      "titre": "L'étranger ",
+      "auteur": "Albert Camus ",
+      "annee": 20000,
+      "genre": "roman",
+      "note": 3,
+      "lu": true
+    },
+    {
+      "id": "eA5qfhqdMKs",
+      "titre": "Un piège sans fin",
+      "auteur": "Oublié ",
+      "annee": 2110,
+      "genre": "roman",
+      "note": 5,
+      "lu": true
+    },
+    {
+      "id": "nZMcCVYFh4M",
+      "titre": "Parachutage",
+      "auteur": "Norbert Zongo",
+      "annee": 1992,
+      "genre": "Aventure",
+      "note": 4.9,
+      "lu": true
+    },
+    {
+      "id": "ppWFx_qbdvQ",
+      "titre": "L'os de Mor-Lam",
+      "auteur": "Biraogo Diop",
+      "annee": null,
+      "genre": "Piece theatral",
+      "note": 4,
+      "lu": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
